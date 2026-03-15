@@ -1,0 +1,7 @@
+{
+  "name": "Halyk Bank Premium",
+  "description": "Премиальный банковский сайт Halyk Bank с современным дизайном, калькулятором и лид-магнитом.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
